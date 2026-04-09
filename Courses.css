@@ -1,0 +1,55 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+body{
+       text-align: center;
+       background: hsl(190, 54%, 73%);
+       color: black;
+       font-size: 15px ;
+       margin: 0px;
+       
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+     
+    padding: 10px;
+    list-style: none;
+    background: #1f3c88;
+    color: whitesmoke;
+    font-size: 40px;
+}
+
+li a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 45px;
+}
+ul{
+    list-style-type: none;
+}
+
+h1{
+    
+    font-size: 50px;
+     
+    
+}
+h2{
+    
+    font-size: 45px;
+
+}
+p{
+    font-size: 35px;
+    
+}
+ul li{
+    font-size: 30px;
+}
+a:active{
+    color:red;
+}
+

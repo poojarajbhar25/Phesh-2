@@ -1,0 +1,116 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+body {
+       text-align: center;
+       background: hsl(190, 76%, 80%);
+       color: black;
+       font-size: 20px ;
+
+ }
+ nav ul{
+    display: flex;
+    gap:20px;
+    justify-content: space-evenly;
+    padding: 10px;
+    list-style: none;
+    background: #1f3c88;
+    
+}
+
+li a{
+      text-align: center;
+      text-decoration: none;
+    color: white;
+    font-size: 30px;
+}
+
+ .form{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+ form {
+    display: flex;
+     flex-direction: column;
+     width: 25%;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    border: 5Px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    background-color: #f9f9f9;
+}
+.easy{
+    font-size: 28px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.rating{
+    margin-top: 10px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.rating label{
+    font-size: 22px;
+     
+}
+
+input[type="radio"]{
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+     
+}
+
+input::placeholder {
+    font-size: 25px;
+    color: gray;
+    font-style: italic;
+}
+
+   
+input, select {
+  width: 100%;
+  height: 50px;
+   box-sizing: border-box;
+}
+
+select {
+  width: 100%;
+  padding: 15px;
+  font-size: 20px;
+  border: 2px solid gray;
+   
+}
+
+h1{
+    font-size: 50px;
+}
+textarea{
+    width: 100%;
+    height: 100px;
+    font-size: 25px;
+}
+.btn-div{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    width: 80px;
+     height: 40px;
+     border: 10%;
+     
+    
+}
+a:active{
+    color:red;
+}
